@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Netflix - Movie App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="app-title">Not Netflix</h1>
+    </header>
+
+    <search class="search-container">
+        <label for="movie-search-input" class="visually-hidden">Search for movies</label>
+        <input type="search" id="movie-search-input" name="q" placeholder="Search for movies..." autocomplete="off">
+    </search>
+
+    <main class="movie-grid" id="movie-display-grid"></main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
